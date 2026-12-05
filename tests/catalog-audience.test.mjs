@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { access, readFile } from "node:fs/promises";
 import test from "node:test";
-import { getAppCopy, getPickupApps, getPriceTags, splitByFloor } from "../catalog-audience.js";
+import { getAppCopy, getAppLink, getPickupApps, getPriceTags, splitByFloor } from "../catalog-audience.js";
 
 const catalogUrl = new URL("../apps.json", import.meta.url);
 
@@ -53,14 +53,14 @@ test("catalogFloorsIncludeExpectedIds", async () => {
   const apps = await loadCatalogApps();
   const { main, family } = splitByFloor(apps);
 
-  assert.equal(apps.length, 14);
+  assert.equal(apps.length, 15);
   assert.deepEqual(
     main.map((app) => app.id).sort(),
     ["bigblade-knight", "chimo", "sentinel-blacklist", "sock-pair", "triad-io", "vegenetica"],
   );
   assert.deepEqual(
     family.map((app) => app.id).sort(),
-    ["ballrace", "fossil-excavation", "math-marathon", "mogumon", "quiz-zukan", "shatepon", "treasure", "umigame-soup"],
+    ["ballrace", "fossil-excavation", "math-marathon", "mogumon", "quiz-rush-sansu", "quiz-zukan", "shatepon", "treasure", "umigame-soup"],
   );
   assert.deepEqual(getPickupApps(apps).map((app) => app.id), ["bigblade-knight"]);
 });
@@ -92,4 +92,18 @@ test("pickupVideosPointAtFilesInTheRepository", async () => {
       await access(new URL(`../${path}`, import.meta.url));
     }
   }
+});
+
+test("androidAppsOpenTheirIntroPageInTheSameTab", () => {
+  const copy = { playAction: "で遊ぶ（別タブ）", introAction: "の紹介を見る" };
+  assert.deepEqual(getAppLink({ url: "https://tamalab.sock-pair.pages.dev/" }, copy), {
+    href: "https://tamalab.sock-pair.pages.dev/",
+    newTab: true,
+    action: "で遊ぶ（別タブ）",
+  });
+  assert.deepEqual(getAppLink({ url: "/quiz-rush-sansu/", platform: "android" }, copy), {
+    href: "/quiz-rush-sansu/",
+    newTab: false,
+    action: "の紹介を見る",
+  });
 });

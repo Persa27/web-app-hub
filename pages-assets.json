@@ -35,6 +35,18 @@
     },
     {
       "from": "media/pv"
+    },
+    {
+      "from": "quiz-rush-sansu"
+    },
+    {
+      "from": "robots.txt"
+    },
+    {
+      "from": "sitemap.xml"
+    },
+    {
+      "from": "llms.txt"
     }
   ]
 }
