@@ -457,6 +457,39 @@
         "imageAlt": "ひらめきスープ。フェルト調のイラストと、質問を選んで謎を解く実際のゲーム画面。",
         "note": "スマートフォン・タブレット・PCのブラウザで遊べます。"
       }
+    },
+    {
+      "id": "quiz-rush-sansu",
+      "uploadedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "categories": [
+        "learn",
+        "race"
+      ],
+      "url": "/quiz-rush-sansu/",
+      "platform": "android",
+      "image": "img/thumbnails/gameplay/quiz-rush-sansu.webp",
+      "imageWidth": 1200,
+      "imageHeight": 800,
+      "tape": "yellow",
+      "audience": "child",
+      "pricing": {
+        "price": 0,
+        "ads": false,
+        "iap": true
+      },
+      "copy": {
+        "name": "クイズラッシュ！さんすう",
+        "kana": "くいずらっしゅ さんすう",
+        "description": "4つの答えから正解を選ぶと車が加速する、足し算・ひき算の計算練習レースゲームです。年長〜小学生向け、広告なし。",
+        "tags": [
+          "Androidアプリ",
+          "足し算・ひき算",
+          "年長〜小学生"
+        ],
+        "imageAlt": "町の道路を走る赤いバスと、足し算の4択問題が表示されたクイズラッシュ！さんすうのレース画面。",
+        "note": "Androidアプリです。Google Playからインストールします。たし算モードは無料、ひき算モードなどは買い切りの追加購入です。"
+      }
     }
   ]
 }

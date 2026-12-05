@@ -20,6 +20,7 @@ export const HUB_COPY = {
   loadError: "作品一覧を取得できませんでした。通信状況を確認して再試行してください。",
   retryButton: "再試行",
   playAction: "で遊ぶ（別タブ）",
+  introAction: "の紹介を見る（Androidアプリ）",
   playButton: "遊んでみる",
   comingPop: "近日登場",
   comingNotice: "開発中です。公開までお待ちください。",

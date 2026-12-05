@@ -1,5 +1,5 @@
 // The page is a TV sales floor: apps.json decides what is on each shelf and on the pickup screen.
-import { getAppCopy, getPickupApps, getPriceTags, isDevelopment, splitByFloor } from "./catalog-audience.js";
+import { getAppCopy, getAppLink, getPickupApps, getPriceTags, isDevelopment, splitByFloor } from "./catalog-audience.js";
 import { formatDate, loadPageViews, sortApps } from "./catalog-sort.js";
 import { getHubCopy } from "./hub-copy.js";
 
@@ -62,9 +62,10 @@ function renderTv(app) {
   const appCopy = getAppCopy(app);
   const developing = isDevelopment(app);
   const screenTag = developing ? "div" : "a";
+  const link = getAppLink(app, copy);
   const screenAttributes = developing
     ? ""
-    : ` href="${esc(app.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${appCopy.name}${copy.playAction}`)}"`;
+    : ` href="${esc(link.href)}"${link.newTab ? ' target="_blank" rel="noopener noreferrer"' : ""} aria-label="${esc(`${appCopy.name}${link.action}`)}"`;
   const card = document.createElement("article");
   card.className = `tv-card${developing ? " is-off" : ""}`;
   card.dataset.id = app.id;
