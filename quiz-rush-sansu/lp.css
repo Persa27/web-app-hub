@@ -320,6 +320,8 @@ p { margin: 0; }
 }
 .loop-pair figure:first-child figcaption b { color: #0f8a62; }
 .loop-pair figure:last-child figcaption b { color: #c8452a; }
+.loop-pair--events { margin-top: 2rem; }
+.loop-pair--events figure:nth-child(n) figcaption b { color: inherit; }
 .loop-end { margin-top: 2rem; max-width: var(--measure); font-weight: 700; }
 
 /* Hyaku-masu comparison: a real paper grid beside a real race screen. */
@@ -340,10 +342,11 @@ p { margin: 0; }
   box-shadow: 0 1px 0 rgb(16 45 61 / 0.1), 6px 8px 0 rgb(16 45 61 / 0.08);
   rotate: -1.5deg;
   max-width: 420px;
+  min-width: 0;
 }
 .masu-grid {
   display: grid;
-  grid-template-columns: repeat(11, 1fr);
+  grid-template-columns: repeat(11, minmax(0, 1fr));
   border-top: 1.5px solid var(--ink);
   border-left: 1.5px solid var(--ink);
   font-family: var(--body);

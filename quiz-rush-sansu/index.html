@@ -19,14 +19,14 @@
   <meta property="og:image" content="https://tamalab-hub.pages.dev/quiz-rush-sansu/ogp.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="クイズラッシュ！さんすうのロゴと、田園の道路を走りながら6＋7を解くゲーム画面">
+  <meta property="og:image:alt" content="クイズラッシュ！さんすうのロゴと、田園の道路を走りながら足し算を解くゲーム画面">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Mochiy+Pop+One&display=swap">
   <link rel="preload" as="image" href="img/hero-town-1280.webp" imagesrcset="img/hero-town-720.webp 720w, img/hero-town-1280.webp 1280w" imagesizes="(min-width: 960px) 560px, 100vw">
-  <link rel="stylesheet" href="lp.css?v=1">
+  <link rel="stylesheet" href="lp.css?v=2">
 
   <script type="application/ld+json">
   {
@@ -58,7 +58,10 @@
         "screenshot": [
           "https://tamalab-hub.pages.dev/quiz-rush-sansu/img/stage-town-1280.webp",
           "https://tamalab-hub.pages.dev/quiz-rush-sansu/img/stage-country-1280.webp",
+          "https://tamalab-hub.pages.dev/quiz-rush-sansu/img/stage-sea-1280.webp",
+          "https://tamalab-hub.pages.dev/quiz-rush-sansu/img/stage-forest-1280.webp",
           "https://tamalab-hub.pages.dev/quiz-rush-sansu/img/stage-mountain-1280.webp",
+          "https://tamalab-hub.pages.dev/quiz-rush-sansu/img/stage-snow-1280.webp",
           "https://tamalab-hub.pages.dev/quiz-rush-sansu/img/garage-1280.webp"
         ],
         "offers": [
@@ -70,15 +73,10 @@
           },
           {
             "@type": "Offer",
-            "name": "ひき算モード（買い切り）",
-            "price": "300",
-            "priceCurrency": "JPY"
-          },
-          {
-            "@type": "Offer",
-            "name": "たし算とひき算モード（買い切り）",
-            "price": "300",
-            "priceCurrency": "JPY"
+            "name": "さんすうプラス（ひき算モード、たし算とひき算モード・月額の定期購入）",
+            "price": "100",
+            "priceCurrency": "JPY",
+            "priceSpecification": { "@type": "UnitPriceSpecification", "price": "100", "priceCurrency": "JPY", "billingDuration": "P1M" }
           }
         ],
         "publisher": { "@id": "https://tamalab-hub.pages.dev/#org" }
@@ -104,7 +102,7 @@
           {
             "@type": "Question",
             "name": "何歳から遊べますか？",
-            "acceptedAnswer": { "@type": "Answer", "text": "年長〜小学生を想定しています。最初のステージ「町」は繰り上がりのない1けたの足し算から始まり、4つの答えから選ぶだけなので、数字が読めれば年長のお子さまでも遊べます。画面の文字はひらがな表示にできます。" }
+            "acceptedAnswer": { "@type": "Answer", "text": "年長〜小学生を想定しています。最初のコース「町」は答えが10までの足し算から始まり、4つの答えから選ぶだけなので、数字が読めれば年長のお子さまでも遊べます。お子さまが見る画面の文字は、ひらがなが中心です。" }
           },
           {
             "@type": "Question",
@@ -119,12 +117,12 @@
           {
             "@type": "Question",
             "name": "料金はかかりますか？",
-            "acceptedAnswer": { "@type": "Answer", "text": "ダウンロードと、たし算モードは無料です。ひき算モードと、たし算とひき算モードは、Google Playの買い切りでそれぞれ300円（日本）です。月額課金ではありません。購入画面は保護者向けの長押し操作の先にあります。" }
+            "acceptedAnswer": { "@type": "Answer", "text": "ダウンロードと、たし算モードは無料です。ひき算モードと、たし算とひき算モードは、月額の定期購入「さんすうプラス」（日本で月額100円・自動更新）で遊べます。登録しなくても、1日1回ずつお試しできます。Google Playの「定期購入」からいつでも解約でき、解約しても期限までは遊べます。以前に買い切りで購入したモードは、そのまま遊べます。購入画面は保護者向けの長押し操作の先にあります。" }
           },
           {
             "@type": "Question",
             "name": "インターネットにつながっていなくても遊べますか？",
-            "acceptedAnswer": { "@type": "Answer", "text": "記録やランキングは端末内に保存され、ゲームはその記録をもとに動きます。追加モードの購入や購入の復元を行うときは、Google Playへの接続が必要です。" }
+            "acceptedAnswer": { "@type": "Answer", "text": "記録やランキングは端末内に保存され、ゲームはその記録をもとに動きます。「さんすうプラス」の登録や確認には、Google Playへの接続が必要です。" }
           },
           {
             "@type": "Question",
@@ -134,7 +132,7 @@
           {
             "@type": "Question",
             "name": "ランキングで知らない人と競いますか？",
-            "acceptedAnswer": { "@type": "Answer", "text": "競いません。ランキングの相手はゲーム内に用意したライバルです。比べるのは、前回のレースや自己ベストといったお子さま自身の記録です。" }
+            "acceptedAnswer": { "@type": "Answer", "text": "競いません。ランキングは30人のリーグですが、相手はゲーム内に用意したライバルです。" }
           }
         ]
       }
@@ -170,7 +168,7 @@
         </a>
         <dl class="facts">
           <div><dt>対象</dt><dd>年長〜小学生</dd></div>
-          <div><dt>料金</dt><dd>無料（追加モードは各300円の買い切り）</dd></div>
+          <div><dt>料金</dt><dd>無料（ひき算などは月額100円の「さんすうプラス」）</dd></div>
           <div><dt>広告</dt><dd>なし</dd></div>
           <div><dt>対応</dt><dd>Android</dd></div>
         </dl>
@@ -210,12 +208,22 @@
       <p class="section-lead">レースは自動で進みます。お子さまがすることは、画面の下に出る4つの答えから1つを選ぶことだけです。</p>
       <div class="loop-pair">
         <figure>
-          <img src="img/race-correct-1200.webp" srcset="img/race-correct-720.webp 720w, img/race-correct-1200.webp 1200w" sizes="(min-width: 960px) 520px, 100vw" width="1200" height="540" loading="lazy" decoding="async" alt="4＋3＝？に7を選んで正解したレース画面">
+          <img src="img/race-correct-1200.webp" srcset="img/race-correct-720.webp 720w, img/race-correct-1200.webp 1200w" sizes="(min-width: 960px) 520px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="3＋8＝？の問題が出ている、8問連続正解中のレース画面">
           <figcaption><b>正解</b>燃料が回復し、加速が1段階上がります。加速は最大10段階です。</figcaption>
         </figure>
         <figure>
-          <img src="img/race-wrong-1200.webp" srcset="img/race-wrong-720.webp 720w, img/race-wrong-1200.webp 1200w" sizes="(min-width: 960px) 520px, 100vw" width="1200" height="540" loading="lazy" decoding="async" alt="3＋1＝？でまちがえた答えにバツが付いたレース画面">
+          <img src="img/race-wrong-1200.webp" srcset="img/race-wrong-720.webp 720w, img/race-wrong-1200.webp 1200w" sizes="(min-width: 960px) 520px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="3＋4＝？でまちがえて、バツが付いたレース画面">
           <figcaption><b>まちがい</b>加速が1段階下がり、少し待ってから次の問題に進みます。</figcaption>
+        </figure>
+      </div>
+      <div class="loop-pair loop-pair--events">
+        <figure>
+          <img src="img/play-rock-1200.webp" srcset="img/play-rock-720.webp 720w, img/play-rock-1200.webp 1200w" sizes="(min-width: 960px) 520px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="数字の2から6がちらばり、順番に押して岩を壊しているレース画面">
+          <figcaption><b>岩が落ちてきたら</b>ちらばった数字を、1から順番にタッチして壊します。</figcaption>
+        </figure>
+        <figure>
+          <img src="img/play-slip-1200.webp" srcset="img/play-slip-720.webp 720w, img/play-slip-1200.webp 1200w" sizes="(min-width: 960px) 520px, 100vw" width="1200" height="675" loading="lazy" decoding="async" alt="いちばん大きい数を探す場面。99、80、46などの数字がちらばったレース画面">
+          <figcaption><b>バナナの皮などですべったら</b>いちばん大きい数や小さい数を見つけると、乗り物が直ります。</figcaption>
         </figure>
       </div>
       <p class="loop-end">燃料がなくなるとレースは終わります。たくさん正解するほど、遠くまで走れます。</p>
@@ -229,7 +237,7 @@
           <div class="masu-sheet" aria-hidden="true">
             <div class="masu-grid" id="masu-grid"></div>
           </div>
-          <img class="masu-shot" src="img/race-correct-720.webp" width="720" height="324" loading="lazy" decoding="async" alt="">
+          <img class="masu-shot" src="img/race-correct-720.webp" width="720" height="405" loading="lazy" decoding="async" alt="">
         </div>
         <div class="table-scroll">
           <table class="compare">
@@ -242,7 +250,7 @@
               <tr><th scope="row">答え方</th><td>答えを書く</td><td>4つの答えから選ぶ</td></tr>
               <tr><th scope="row">正解・不正解がわかるのは</th><td>答え合わせのとき</td><td>答えたすぐあと。車の速さで伝わります</td></tr>
               <tr><th scope="row">問題</th><td>同じプリントは同じ問題</td><td>毎回作られるので、答えを覚えられない</td></tr>
-              <tr><th scope="row">むずかしさ</th><td>プリントを選んで調整</td><td>先のステージほど数が大きくなる</td></tr>
+              <tr><th scope="row">むずかしさ</th><td>プリントを選んで調整</td><td>町は答えが10まで。その先は1〜9どうしの計算</td></tr>
               <tr><th scope="row">続けた記録</th><td>タイムを書きとめる</td><td>走った距離・正解数を自動で記録。まいにちグラフで見られます</td></tr>
             </tbody>
           </table>
@@ -254,24 +262,24 @@
     <section class="course" aria-labelledby="course-title">
       <div class="wrap">
         <h2 id="course-title">町からはじまり、ゴールをめざすコース</h2>
-        <p class="section-lead">走った距離で景色が変わり、問題も少しずつむずかしくなります。下の説明は、たし算モードで出る問題です。</p>
+        <p class="section-lead">走った距離で景色が変わります。問題は、百ます計算と同じ1〜9の数の組み合わせです。</p>
       </div>
       <ol class="road">
         <li class="road-car" aria-hidden="true"><span></span></li>
         <li class="stop">
           <p class="km">ステージ1</p>
           <div class="stop-body">
-            <img src="img/stage-town-720.webp" srcset="img/stage-town-720.webp 720w, img/stage-town-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="ビルと街路樹のある町のステージ。5＋1＝？の問題">
+            <img src="img/stage-town-720.webp" srcset="img/stage-town-720.webp 720w, img/stage-town-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="ビルと街路樹のある町のコース。足し算の問題">
             <div>
               <h3>町</h3>
-              <p>繰り上がりのない1けたの足し算から始まります。年長のお子さまの最初の1回に向いています。</p>
+              <p>答えが10までの足し算から始まります。年長のお子さまの最初の1回に向いています。</p>
             </div>
           </div>
         </li>
         <li class="stop">
           <p class="km">ステージ2</p>
           <div class="stop-body">
-            <img src="img/stage-country-720.webp" srcset="img/stage-country-720.webp 720w, img/stage-country-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="畑と小川のある田園のステージ。6＋7＝？の問題">
+            <img src="img/stage-country-720.webp" srcset="img/stage-country-720.webp 720w, img/stage-country-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="畑と小川のある田園のコース。7＋6＝？の問題">
             <div>
               <h3>田園</h3>
               <p>答えが10をこえる、繰り上がりのある足し算が出てきます。</p>
@@ -281,10 +289,40 @@
         <li class="stop">
           <p class="km">ステージ3</p>
           <div class="stop-body">
-            <img src="img/stage-mountain-720.webp" srcset="img/stage-mountain-720.webp 720w, img/stage-mountain-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="針葉樹の山道のステージ。10＋10＝？の問題">
+            <img src="img/stage-sea-720.webp" srcset="img/stage-sea-720.webp 720w, img/stage-sea-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="サンゴや海藻の中を海賊船で走る、海の中のコース">
+            <div>
+              <h3>海の中</h3>
+              <p>サンゴや沈没船のあいだを、泡のトンネルをくぐって走ります。</p>
+            </div>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="km">ステージ4</p>
+          <div class="stop-body">
+            <img src="img/stage-forest-720.webp" srcset="img/stage-forest-720.webp 720w, img/stage-forest-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="大きな木のあいだをタクシーで走る、森のコース">
+            <div>
+              <h3>森</h3>
+              <p>大きな木のあいだから、シカやウサギが顔を出します。</p>
+            </div>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="km">ステージ5</p>
+          <div class="stop-body">
+            <img src="img/stage-mountain-720.webp" srcset="img/stage-mountain-720.webp 720w, img/stage-mountain-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="針葉樹の山道をドリルカーで走る、山のコース">
             <div>
               <h3>山</h3>
-              <p>15までの数どうしの計算になります。</p>
+              <p>山道とトンネルをぬけて、坂をのぼります。</p>
+            </div>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="km">ステージ6</p>
+          <div class="stop-body">
+            <img src="img/stage-snow-720.webp" srcset="img/stage-snow-720.webp 720w, img/stage-snow-1280.webp 1280w" sizes="(min-width: 960px) 520px, 80vw" width="1280" height="720" loading="lazy" decoding="async" alt="雪だるまとオーロラのある、雪の国のコース">
+            <div>
+              <h3>雪の国</h3>
+              <p>雪だるまとオーロラの中を走り、氷のトンネルをくぐります。</p>
             </div>
           </div>
         </li>
@@ -294,7 +332,7 @@
             <div class="secret-card" aria-hidden="true">？</div>
             <div>
               <h3>この先は、ないしょ</h3>
-              <p>山をこえた先にも、まだステージが続きます。どんな景色かは、走ってたしかめてください。燃料の減りも速くなるので、続けて正解することが大切になります。</p>
+              <p>雪の国をこえた先にも、まだコースが続きます。どんな景色かは、走ってたしかめてください。エンディングのあとには、お楽しみも待っています。</p>
             </div>
           </div>
         </li>
@@ -305,18 +343,19 @@
     </section>
 
     <section class="wrap collect" aria-labelledby="collect-title">
-      <h2 id="collect-title">30台の車集めと、前回の自分との勝負</h2>
+      <h2 id="collect-title">70台の乗り物集めと、12段のリーグ</h2>
       <div class="collect-grid">
-        <img class="collect-main" src="img/garage-1280.webp" srcset="img/garage-720.webp 720w, img/garage-1280.webp 1280w" sizes="(min-width: 960px) 620px, 100vw" width="1280" height="720" loading="lazy" decoding="async" alt="バスや消防車などが並ぶ、30台の車のコレクション画面">
+        <img class="collect-main" src="img/garage-1280.webp" srcset="img/garage-720.webp 720w, img/garage-1280.webp 1280w" sizes="(min-width: 960px) 620px, 100vw" width="1280" height="720" loading="lazy" decoding="async" alt="ボートやヨットなどが並ぶ、70台の乗り物のコレクション画面">
         <div class="collect-text">
-          <p>たくさん正解する、新しいステージに着く、加速レベル10に届く、といった条件を満たすと、新しい車が手に入ります。車の性能はすべて同じなので、好きな車で走れます。</p>
-          <p>ハイスコアランキングでは、前回のレースや自己ベストとの差がわかります。ランキングの相手はゲーム内のライバルで、知らない人と競うことはありません。</p>
+          <p>消防車、新幹線、寿司カー、きょうりゅうカー、モンスタートラック。船や飛行機も集められます。たくさん正解する、新しいコースに着く、リーグで勝ち上がる、といった条件を満たすと手に入ります。性能はすべて同じなので、好きな乗り物で走れます。</p>
+          <p>12台の乗り物は、加速10で正解すると「ひっさつわざ」を出します。パンダカーがでんぐり返しをしたり、クジラのふねが大ジャンプしたりします。</p>
+          <p>ランキングは30人のリーグです。ひよこリーグからドラゴンリーグまで12段あり、1位になると上のリーグに進みます。相手はゲーム内のライバルで、知らない人と競うことはありません。</p>
           <p>走った距離はレースが終わっても積み上がり、まいにちグラフで毎日の記録を見返せます。</p>
         </div>
       </div>
       <div class="collect-shots">
-        <img src="img/car-reward-600.webp" srcset="img/car-reward-600.webp 600w, img/car-reward-960.webp 960w" sizes="(min-width: 720px) 50vw, 100vw" width="960" height="720" loading="lazy" decoding="async" alt="加速レベル10に届いてスポーツカーを手に入れた画面">
-        <img src="img/ranking-600.webp" srcset="img/ranking-600.webp 600w, img/ranking-960.webp 960w" sizes="(min-width: 720px) 50vw, 100vw" width="960" height="720" loading="lazy" decoding="async" alt="ハイスコアランキングで順位が上がった画面">
+        <img src="img/car-reward-600.webp" srcset="img/car-reward-600.webp 600w, img/car-reward-960.webp 960w" sizes="(min-width: 720px) 50vw, 100vw" width="960" height="540" loading="lazy" decoding="async" alt="20問続けて正解してモンスタートラックを手に入れた画面">
+        <img src="img/ranking-600.webp" srcset="img/ranking-600.webp 600w, img/ranking-960.webp 960w" sizes="(min-width: 720px) 50vw, 100vw" width="960" height="540" loading="lazy" decoding="async" alt="くまリーグで30人中5位のランキング画面">
       </div>
     </section>
 
@@ -327,9 +366,8 @@
           <div><dt>広告</dt><dd>表示しません。</dd></div>
           <div><dt>アカウント</dt><dd>登録は不要です。名前やメールアドレスを入力する場面はありません。</dd></div>
           <div><dt>記録の保存先</dt><dd>記録とランキングは端末内に保存します。アクセス解析のツールは入れていません。</dd></div>
-          <div><dt>通信</dt><dd>追加モードの購入と、購入の復元のときにだけGoogle Playに接続します。</dd></div>
-          <div><dt>購入</dt><dd>追加モードは買い切りで、月額課金はありません。購入画面は保護者向けの長押し操作の先にあるので、お子さまが誤って開くことはありません。</dd></div>
-          <div><dt>文字の表示</dt><dd>設定で、ひらがな表示と漢字表示を切り替えられます。</dd></div>
+          <div><dt>通信</dt><dd>「さんすうプラス」の登録状況の確認や購入のために、Google Playに接続します。</dd></div>
+          <div><dt>購入</dt><dd>ひき算モードと、たし算とひき算モードは、月額の定期購入「さんすうプラス」です。毎月自動で更新され、Google Playからいつでも解約できます。購入画面は、保護者向けの長押し操作の先にあります。</dd></div>
         </dl>
         <p class="disclaimer">本アプリは、子どもが計算問題に楽しく取り組むきっかけを提供する学習ゲームです。学習効果や計算力の向上を保証するものではありません。</p>
         <p class="policy-link"><a href="/privacy-quiz-boost">プライバシーポリシーを読む</a></p>
@@ -349,23 +387,23 @@
             </tr>
             <tr>
               <th scope="row"><img src="img/mode-subtraction.webp" width="400" height="110" loading="lazy" alt="ひきざん"></th>
-              <td>ひき算（答えはマイナスになりません）</td><td>300円・買い切り</td>
+              <td>ひき算（答えはマイナスになりません）</td><td>さんすうプラス<br>月額100円（1日1回お試し）</td>
             </tr>
             <tr>
               <th scope="row"><img src="img/mode-mixed.webp" width="400" height="117" loading="lazy" alt="たしざんとひきざん"></th>
-              <td>足し算とひき算がまざって出ます</td><td>300円・買い切り</td>
+              <td>足し算とひき算がまざって出ます</td><td>さんすうプラス<br>月額100円（1日1回お試し）</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="modes-note">価格は日本のGoogle Playでの価格です。実際の価格はGoogle Playの購入画面に表示されます。</p>
+      <p class="modes-note">「さんすうプラス」ひとつで、両方のモードを遊べます。毎月自動で更新され、いつでも解約できます。以前に買い切りで購入したモードは、そのまま遊べます。価格は日本のGoogle Playでの価格です。実際の価格はGoogle Playの購入画面に表示されます。</p>
     </section>
 
     <section class="wrap faq" aria-labelledby="faq-title">
       <h2 id="faq-title">よくある質問</h2>
       <details>
         <summary>何歳から遊べますか？</summary>
-        <p>年長〜小学生を想定しています。最初のステージ「町」は繰り上がりのない1けたの足し算から始まり、4つの答えから選ぶだけなので、数字が読めれば年長のお子さまでも遊べます。画面の文字はひらがな表示にできます。</p>
+        <p>年長〜小学生を想定しています。最初のコース「町」は答えが10までの足し算から始まり、4つの答えから選ぶだけなので、数字が読めれば年長のお子さまでも遊べます。お子さまが見る画面の文字は、ひらがなが中心です。</p>
       </details>
       <details>
         <summary>百ます計算（百マス計算）とどう違いますか？</summary>
@@ -377,11 +415,11 @@
       </details>
       <details>
         <summary>料金はかかりますか？</summary>
-        <p>ダウンロードと、たし算モードは無料です。ひき算モードと、たし算とひき算モードは、Google Playの買い切りでそれぞれ300円（日本）です。月額課金ではありません。購入画面は保護者向けの長押し操作の先にあります。</p>
+        <p>ダウンロードと、たし算モードは無料です。ひき算モードと、たし算とひき算モードは、月額の定期購入「さんすうプラス」（日本で月額100円・自動更新）で遊べます。登録しなくても、1日1回ずつお試しできます。Google Playの「定期購入」からいつでも解約でき、解約しても期限までは遊べます。以前に買い切りで購入したモードは、そのまま遊べます。購入画面は保護者向けの長押し操作の先にあります。</p>
       </details>
       <details>
         <summary>インターネットにつながっていなくても遊べますか？</summary>
-        <p>記録やランキングは端末内に保存され、ゲームはその記録をもとに動きます。追加モードの購入や購入の復元を行うときは、Google Playへの接続が必要です。</p>
+        <p>記録やランキングは端末内に保存され、ゲームはその記録をもとに動きます。「さんすうプラス」の登録や確認には、Google Playへの接続が必要です。</p>
       </details>
       <details>
         <summary>iPhoneやiPadで遊べますか？</summary>
@@ -389,7 +427,7 @@
       </details>
       <details>
         <summary>ランキングで知らない人と競いますか？</summary>
-        <p>競いません。ランキングの相手はゲーム内に用意したライバルです。比べるのは、前回のレースや自己ベストといったお子さま自身の記録です。</p>
+        <p>競いません。ランキングは30人のリーグですが、相手はゲーム内に用意したライバルです。</p>
       </details>
     </section>
 
