@@ -22,6 +22,9 @@ test('migrationNoticeUrlValidationAcceptsCurrentPagesAliases', async () => {
   assert.equal(isApprovedPagesUrl('https://tamalab.hub-6r8.pages.dev/'), true);
   assert.equal(isApprovedPagesUrl('http://tamalab.hub.pages.dev/'), false);
   assert.equal(isApprovedPagesUrl('https://tamalab.hub.pages.dev.evil.example/'), false);
+  assert.equal(isApprovedAppUrl('/quiz-rush-sansu/'), true);
+  assert.equal(isApprovedAppUrl('//evil.example/'), false);
+  assert.equal(isApprovedAppUrl('/../secret/'), false);
 });
 
 test('Hub build contains all catalog images and pages, without repository files', async () => {
@@ -29,12 +32,18 @@ test('Hub build contains all catalog images and pages, without repository files'
   assert.equal(result.status, 0, result.stderr);
   const output = join(root, '.pages-dist');
   const files = await readdir(output);
-  for (const file of ['index.html', 'main.js', 'catalog-audience.js', 'catalog-sort.js', 'hub-copy.js', 'style.css', 'apps.json', 'privacy-quiz-boost.html', '404.html']) {
+  for (const file of ['index.html', 'main.js', 'catalog-audience.js', 'catalog-sort.js', 'hub-copy.js', 'style.css', 'apps.json', 'privacy-quiz-boost.html', '404.html', 'robots.txt', 'sitemap.xml', 'llms.txt']) {
     assert.ok(files.includes(file), file);
   }
   for (const name of ['.git', '.env', '.vercel', 'docs', 'tests', 'node_modules']) assert.ok(!files.includes(name), name);
   const catalog = JSON.parse(await readFile(join(output, 'apps.json'), 'utf8'));
-  assert.equal(catalog.apps.length, 14);
+  assert.equal(catalog.apps.length, 15);
+  for (const file of ['index.html', 'lp.css', 'lp.js', 'ogp.jpg', 'img/hero-town-1280.webp', 'img/icon-512.png']) {
+    await readFile(join(output, 'quiz-rush-sansu', file));
+  }
+  const quizRush = catalog.apps.find(app => app.id === 'quiz-rush-sansu');
+  assert.equal(quizRush?.url, '/quiz-rush-sansu/');
+  assert.equal(quizRush?.platform, 'android');
   assert.equal(catalog.apps.filter(app => app.status === 'development').length, 3);
   const vegenetica = catalog.apps.find(app => app.id === 'vegenetica');
   assert.equal(vegenetica?.status, 'published');

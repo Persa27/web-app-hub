@@ -25,6 +25,12 @@ export function getPickupApps(apps) {
     .sort((left, right) => left.pickup - right.pickup);
 }
 
+// Web games open in a new tab to play; an Android app links to its intro page on this site.
+export function getAppLink(app, copy) {
+  if (app.platform === "android") return { href: app.url, newTab: false, action: copy.introAction };
+  return { href: app.url, newTab: true, action: copy.playAction };
+}
+
 export function getAppCopy(app) {
   return app.copy;
 }
