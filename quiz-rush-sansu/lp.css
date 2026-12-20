@@ -320,6 +320,7 @@ p { margin: 0; }
 }
 .loop-pair figure:first-child figcaption b { color: #0f8a62; }
 .loop-pair figure:last-child figcaption b { color: #c8452a; }
+.events-title { margin-top: 3.5rem; font-family: var(--display); font-weight: 400; font-size: 1.5rem; line-height: 1.4; }
 .loop-pair--events { margin-top: 2rem; }
 .loop-pair--events figure:nth-child(n) figcaption b { color: inherit; }
 .loop-end { margin-top: 2rem; max-width: var(--measure); font-weight: 700; }
@@ -559,7 +560,25 @@ p { margin: 0; }
 }
 .mode-table thead th { font-weight: 700; border-bottom: 3px solid var(--ink); }
 .mode-table tbody th { width: 13rem; }
-.mode-table tbody th img { width: 11rem; }
+.mode-tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 11rem;
+  min-height: 3.1rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 12px;
+  border: 3px solid var(--white);
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.1rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.mode-tag--addition { background: #ffd43b; box-shadow: 0 0 0 2px #ffd43b; }
+.mode-tag--subtraction { background: #66c5ff; box-shadow: 0 0 0 2px #66c5ff; }
+.mode-tag--mixed { background: #cb9bf7; box-shadow: 0 0 0 2px #cb9bf7; }
 .mode-table td:last-child { white-space: nowrap; }
 .mode-table strong { font-family: var(--display); font-weight: 400; color: #0f8a62; font-size: 1.15rem; }
 .modes-note { margin-top: 1rem; font-size: 0.875rem; color: var(--ink-soft); }
