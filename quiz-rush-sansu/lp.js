@@ -116,3 +116,14 @@ launch?.addEventListener("click", (event) => {
   launch.replaceWith(iframe);
   iframe.focus();
 });
+
+// 4. The store counts where its visitors come from: "lp" as written in the HTML, or what brought them to this page.
+const arrived = new URLSearchParams(window.location.search);
+document.querySelectorAll("a.badge").forEach((link) => {
+  const store = new URL(link.href);
+  ["utm_source", "utm_medium", "utm_campaign", "utm_content"].forEach((key) => {
+    const value = arrived.get(key);
+    if (value && /^[\w.-]{1,40}$/.test(value)) store.searchParams.set(key, value);
+  });
+  link.href = store.href;
+});
